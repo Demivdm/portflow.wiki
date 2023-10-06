@@ -27,3 +27,4 @@ Dit is goede bewijslast omdat ik het idee van de nieuwe kleuren voor het product
 
 **Feedback docent**
 
+Kijk naar hoe de dynamiek anders is wanneer je een design review in persoon gaat houden.
