@@ -17,6 +17,8 @@ Dit is goede bewijslast omdat ik de opdrachtgever (de belanghebbende) heb geïnf
 
 **Feedback docent**
 
+In portflow achter de titel met het stuk bewijslast, nog een aanvulling met wat er precies in zit. bijvoorbeeld "benoemt teamresultaten - stand ups"
+
 ### 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
 
 Ik heb voldaan aan deze indicator omdat ik het niet helemaal eens was met de gekozen kleuren. Dit heb ik onderbouwd door met tekst uit te leggen waarom ik andere kleuren voorleg. Vervolgens heb ik mijn ideeën overtuigend overgebracht door foto's van het contrast ratio te laten zien.
