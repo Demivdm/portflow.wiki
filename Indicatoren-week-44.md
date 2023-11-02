@@ -1,4 +1,3 @@
-# Indicatoren week 44
 
 ## 3.1.1 Richt in overleg projecten in volgens de development-lifecycle.
 
@@ -9,3 +8,13 @@ Dit is goede bewijslast omdat het laat zien dat ik er (met mijn groepje) over na
 Mijn leervraag/tip voor mezelf voor de volgende keer is om het tags te maken ipv de fase in de beschrijving te zetten. Nu moet je op de taak klikken om te zien bij welke het fase past. Door hier een tag van te maken zou je al direct op het projectboard kunnen zien wat voor taak het is.
 
 _Tip van Suus:_ probeer te kijken hoe het voor mij werkt, en hoe ik profiteer van het inrichten van het project in de dlc. De wiki is documentatie en geen inrichting
+
+## 3.1.2 Combineert onderbouwd principes, conventies en best-practices op het gebied van frontend design en development.
+
+Ik heb samen met mijn groepje gebruik gemaakt van best practices door een algemeen global css file te maken met hierin alle kleuren die we nodig hebben. Op deze manier hoef ik mezelf niet te herhalen en is er maar 1 bestand met kleuren ipv dat het in ieder bestand opnieuw moet worden gedefinieerd.
+
+Verder heb ik dit principe gecombineerd door binnen mijn groepje code conventies af te spreken. Hierdoor blijft de code netjes en consistent. Door gebruik te maken van comments boven de code, is het makkelijker voor mijn teamgenoten(en mij zelf) om onbekende code te begrijpen.
+
+_Tip van Suus:_ : Code voorbeelden toevoegen, zorg dat de code conventies beter onderbouwd zijn en er een bestand is met voorbeelden. Maak de code conventies visueel.
+
+## 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
