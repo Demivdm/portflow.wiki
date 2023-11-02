@@ -15,8 +15,12 @@ Ik heb samen met mijn groepje gebruik gemaakt van best practices door een algeme
 
 Verder heb ik dit principe gecombineerd door binnen mijn groepje code conventies af te spreken. Hierdoor blijft de code netjes en consistent. Door gebruik te maken van comments boven de code, is het makkelijker voor mijn teamgenoten(en mij zelf) om onbekende code te begrijpen.
 
-_Tip van Suus:_ : Code voorbeelden toevoegen, zorg dat de code conventies beter onderbouwd zijn en er een bestand is met voorbeelden. Maak de code conventies visueel.
+_Tip van Suus:_ Code voorbeelden toevoegen, zorg dat de code conventies beter onderbouwd zijn en er een bestand is met voorbeelden. Maak de code conventies visueel.
 
 ## 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
 
-Om dit critera te behalen heb ik gebruik gemaakt van complexe code. Ik heb eerst een link gemaakt met de connectie naar de database. Vervolgens heb ik in een apart bestand de queries neergezet. Vervolgens heb ik aan de hand van graphql een for each loop geschreven zodat ik meerdere werkvormen kon ophalen. Dit is allemaal gemaakt op het framework Svelte(kit). Met als tool Hygraph.
+Om dit critera te behalen heb ik gebruik gemaakt van "complexe" code. Ik heb eerst een link gemaakt met de connectie naar de database. Vervolgens heb ik in een apart bestand de queries neergezet. Daarna heb ik aan de hand van graphql een for each loop geschreven zodat ik meerdere werkvormen kon ophalen. Dit is allemaal gemaakt met het framework Svelte(kit).
+
+Dit is goede bewijslast omdat het complex wordt doordat de data opgehaald moet worden uit hygraph, dan in een variabel link gezet wordt en vervolgens weer aangeroepen moet worden. Daarnaast heb ik gebruik gemaakt van onder andere de tool Hygraph
+
+_Tip van Suus:_
