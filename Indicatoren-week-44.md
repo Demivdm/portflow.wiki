@@ -18,3 +18,5 @@ Verder heb ik dit principe gecombineerd door binnen mijn groepje code conventies
 _Tip van Suus:_ : Code voorbeelden toevoegen, zorg dat de code conventies beter onderbouwd zijn en er een bestand is met voorbeelden. Maak de code conventies visueel.
 
 ## 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks.
+
+Om dit critera te behalen heb ik gebruik gemaakt van complexe code. Ik heb eerst een link gemaakt met de connectie naar de database. Vervolgens heb ik in een apart bestand de queries neergezet. Vervolgens heb ik aan de hand van graphql een for each loop geschreven zodat ik meerdere werkvormen kon ophalen. Dit is allemaal gemaakt op het framework Svelte(kit). Met als tool Hygraph.
